@@ -9,8 +9,13 @@ abstract: >-
 
 
   Developed as part of the ARDC Community Data Lab Phase 2, Work Package 2.
-  This project is supported by the Australian Research Data Commons (ARDC).
-  The ARDC is funded by NCRIS.
+
+
+  Enhanced Analytics is a co-investment partnership with the Australian
+  Research Data Commons (ARDC) through the HASS and Indigenous Research Data
+  Commons (DOI: 10.3565/6q82-h815). The ARDC is enabled by the Australian
+  Government’s National Collaborative Research Infrastructure Strategy
+  (NCRIS).
 type: software
 authors:
   - name: Melbourne Data Analytics Platform
