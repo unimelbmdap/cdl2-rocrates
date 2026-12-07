@@ -47,3 +47,12 @@
 .md-typeset details.card8 { border-color: #8e24aa; }
 .md-typeset .card8 > summary,
 .md-typeset .card8 > .admonition-title { background-color: rgba(142, 36, 170, 0.15); }
+
+/* ARDC acknowledgement logos. ARDC's guidelines set a minimum width of 200px
+   for its logo, which is about 30% of this lockup, so show it at 720px where
+   the page allows. The SVG carries its own white background and clear space. */
+.md-typeset img[src$="ardc-ncris-lockup.svg"] {
+  display: block;
+  width: 720px;
+  max-width: 100%;
+}
